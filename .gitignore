@@ -1,0 +1,9 @@
+# Ignore twi_driver and i2c drivers
+twi_driver.c
+twi_driver.h
+i2c.c
+i2c.h
+
+# Ignore proposal and libmango.a
+proposal.md
+libmango.a
